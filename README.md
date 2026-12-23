@@ -14,6 +14,10 @@ No multiplayer, no lobby, nobody blowing up your car. Your story stays yours. On
 
 ### [⬇️ Download the latest version](../../releases/latest)
 
+## 🎬 Trailer
+
+https://github.com/user-attachments/assets/8f643494-58b6-4224-b2f4-1c0e2ecfb050
+
 ## 📱 How it works
 
 | Find it, share it | Someone takes the bait |
