@@ -107,4 +107,4 @@ Close the game and delete `plugins/rip-advisor.asi`, `plugins/rip-advisor.ini`, 
 - Fonts: DM Sans and Barlow Condensed (SIL Open Font License, included in the download).
 - Some place photos in the images: [gtadb.org](https://map.gtadb.org) and contributors ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), cropped, graded, text added.
 
-*Unofficial fan-made parody. Not affiliated with or endorsed by Rockstar Games, Take-Two Interactive or Tripadvisor.*
+*Unofficial fan-made parody.*
