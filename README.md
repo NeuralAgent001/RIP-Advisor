@@ -111,4 +111,6 @@ Close the game and delete `plugins/rip-advisor.asi`, `plugins/rip-advisor.ini`, 
 - Fonts: DM Sans and Barlow Condensed (SIL Open Font License, included in the download).
 - Some place photos in the images: [gtadb.org](https://map.gtadb.org) and contributors ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), cropped, graded, text added.
 
+Everything here is free. If you enjoy it, you can [buy me a coffee](https://buymeacoffee.com/neuralagent001) ☕
+
 *Unofficial fan-made parody.*
