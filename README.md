@@ -28,13 +28,36 @@ https://github.com/user-attachments/assets/8f643494-58b6-4224-b2f4-1c0e2ecfb050
 |---|---|
 | ![Notification near a place](images/notification.jpg) | ![Rating a place in skulls](images/verdict.jpg) |
 
+## 🆕 New in 0.9.7
+
+https://github.com/user-attachments/assets/edacb665-b55a-443e-93bd-2fbe73881368
+
+| A map in your phone | Know who survived |
+|---|---|
+| ![Every shared place on a map, inside the phone](images/new-map.jpg) | ![The activity feed: who found and rated your places](images/new-activity.jpg) |
+
+| Put a face on it | Sharper photos |
+|---|---|
+| ![The six selfie poses](images/new-selfie.jpg) | ![The same photo before and after the update](images/new-photos.jpg) |
+
+**See any photo bigger**
+
+![A photo opened from a review, zoomed in, then full screen](images/new-zoom.jpg)
+
+- **The map is in your phone.** Every shared place on a full map: zoom, filter by category, pick a pin, set the GPS.
+- **Activity.** See who found or rated your places, and what just happened everywhere.
+- **Profile pictures.** Take a selfie with 6 poses, or shoot anything else. It shows next to your nickname.
+- **Sharper photos**, four times more detailed.
+- **See it bigger.** Open any photo from its review, zoom in up to full screen and move around.
+
 ## Features
 
-- **A living, shared map.** Every place comes from a real player, and new ones appear as people post them.
+- **A living, shared map**, right in the app. Every place comes from a real player, and new ones appear as people post them.
 - **A real phone app.** It opens on the actual phone screen, from its own icon.
 - **Share your discoveries.** Take a photo with the phone, write a title and a review, pick one of 10 categories. Out of ideas? Use a ready-made message.
 - **Go and see.** Set the GPS to any place, go there and it counts as found.
 - **Rate it in skulls**, from 0 to 5. You can only rate places you have actually been to.
+- **Activity feed and profile pictures.** Know who survived your places, and put a face on the culprits.
 - **World leaderboard.** Pick a nickname, earn XP for every place you find or share, and climb the ranking of the best explorers.
 - **Discreet notifications** when you pass near a place you have not found yet. You can turn off the sound, or the notifications altogether, in the settings.
 - **No spoilers, both ways.** Mark your own post as a spoiler to hide its review and photo from others until they find the place. Or turn on "Hide the spoilers" in the settings: every place you have not found yet stays secret, and the GPS only points to the area.
@@ -55,7 +78,7 @@ Played in-game on VISE 0.9.0. Versions 0.9.1, 0.9.5 and 0.9.7 pass our automated
 ## Installation
 
 1. Close the game.
-2. Download **RIP-Advisor-0.9.6.zip** from the [latest release](../../releases/latest).
+2. Download **RIP-Advisor-0.9.7.zip** from the [latest release](../../releases/latest).
 3. Copy its `plugins` and `scripts` folders into the folder where VISE is installed, next to your runner's `.exe`. Accept to merge the folders.
 4. Start the game, load your save, take out your phone and open **RIP Advisor**. If the icon is missing, take out your phone and press **F8**.
 5. Choose a nickname. That's it.
@@ -64,7 +87,7 @@ Played in-game on VISE 0.9.0. Versions 0.9.1, 0.9.5 and 0.9.7 pass our automated
 
 ## Good to know
 
-- **What is public:** your nickname, your reviews, their location in the game and the photos you attach. Do not use your real name.
+- **What is public:** your nickname, your profile picture, your reviews, their location in the game and the photos you attach. Other players also see which places you find and how you rate them. Do not use your real name.
 - **What is sent:** photos only show the game. There is no e-mail and no password. Your IP address is only used, in scrambled form, to limit how many accounts are created per day.
 - **Content is written by players** and is not checked before it appears. If something is out of line, use the Report button so it can be moderated.
 - **Your account lives on your PC**, in `%LOCALAPPDATA%\RIPAdvisor`. If you delete that folder, the account cannot be recovered. You can delete your account and everything you posted from the app's settings.
@@ -84,6 +107,13 @@ Close the game and delete `plugins/rip-advisor.asi`, `plugins/rip-advisor.ini`, 
 
 **Marre des sites de cartes interactives ?** Plus besoin, tout est dans ton téléphone. Et chaque découverte te fait grimper dans le classement mondial des explorateurs.
 
+**Nouveau dans la 0.9.7 :**
+- **La carte est dans ton téléphone :** tous les lieux partagés, avec zoom, filtres par catégorie et GPS.
+- **L'activité :** vois qui a trouvé ou noté tes lieux, et ce qui vient de se passer partout.
+- **Les photos de profil :** un selfie avec 6 poses, ou la photo que tu veux.
+- **Des photos plus nettes**, quatre fois plus détaillées.
+- **Les photos en grand :** ouvre une photo depuis sa fiche, zoome jusqu'au plein écran et déplace-toi dedans.
+
 **Zéro spoil :** marque ta publication comme spoiler pour ne rien gâcher aux autres, ou active « Cacher les spoilers » dans les réglages pour garder chaque lieu secret jusqu'à ce que tu le trouves.
 
 **Notifications :** une alerte discrète quand tu passes près d'un lieu. Tu peux couper le son, ou toutes les notifications, dans les réglages.
@@ -93,14 +123,14 @@ Close the game and delete `plugins/rip-advisor.asi`, `plugins/rip-advisor.ini`, 
 **Installation**
 
 1. Ferme le jeu.
-2. Télécharge **RIP-Advisor-0.9.6.zip** dans la [dernière version](../../releases/latest).
+2. Télécharge **RIP-Advisor-0.9.7.zip** dans la [dernière version](../../releases/latest).
 3. Copie ses dossiers `plugins` et `scripts` dans le dossier où VISE est installé, à côté du `.exe` de ton lanceur. Accepte de fusionner les dossiers.
 4. Lance le jeu, charge ta partie, sors ton téléphone et ouvre **RIP Advisor**. Si l'icône manque, sors ton téléphone et appuie sur **F8**.
 5. Choisis un pseudo. C'est tout.
 
 **Mise à jour :** mêmes étapes, en remplaçant les fichiers. Ton compte est gardé.
 
-**Bon à savoir :** ton pseudo, tes avis, leur position dans le jeu et tes photos sont publics, donc n'utilise pas ton vrai nom. Les avis sont écrits par les joueurs : si l'un d'eux pose problème, utilise le bouton Signaler.
+**Bon à savoir :** ton pseudo, ta photo de profil, tes avis, leur position dans le jeu et tes photos sont publics. Les autres joueurs voient aussi les lieux que tu trouves et tes notes. N'utilise donc pas ton vrai nom. Les avis sont écrits par les joueurs : si l'un d'eux pose problème, utilise le bouton Signaler.
 
 **Un souci ?** Donne ta version de VISE, ta carte graphique et ta manette, et joins ton fichier `vise.log`. Avant de le publier, vérifie qu'il ne montre pas ton nom d'utilisateur Windows.
 
