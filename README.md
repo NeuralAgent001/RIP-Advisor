@@ -143,4 +143,5 @@ Close the game and delete `plugins/rip-advisor.asi`, `plugins/rip-advisor.ini`, 
 
 Everything here is free. If you enjoy it, you can [buy me a coffee](https://buymeacoffee.com/neuralagent001) ☕
 
+https://www.libertycity.net/user/Neural001/
 *Unofficial fan-made parody.*
