@@ -28,7 +28,12 @@ https://github.com/user-attachments/assets/8f643494-58b6-4224-b2f4-1c0e2ecfb050
 |---|---|
 | ![Notification near a place](images/notification.jpg) | ![Rating a place in skulls](images/verdict.jpg) |
 
-## 🆕 New in 0.9.8
+## 🆕 New in 0.9.9
+
+- **Treasure hunt:** "Hot or cold?" now tells you if you are getting warmer or colder, and your phone tells you when a new photo arrives.
+- **Keyboard & mouse support** and better Xbox 360 controller support.
+
+## Already there since 0.9.8
 
 ![The weekly treasure hunt: look at the mystery photo, search for the place, win 50 XP](images/new-mystery.jpg)
 
@@ -79,7 +84,7 @@ https://github.com/user-attachments/assets/edacb665-b55a-443e-93bd-2fbe73881368
 - **Discreet notifications** when you pass near a place you have not found yet. You can turn off the sound, or the notifications altogether, in the settings.
 - **No spoilers, both ways.** Mark your own post as a spoiler to hide its review and photo from others until they find the place. Or turn on "Hide the spoilers" in the settings: every place you have not found yet stays secret, and the GPS only points to the area.
 - **4 languages**: English, French, Spanish and Italian, with a Translate button for reviews written in another language.
-- **Keyboard, Xbox and PlayStation controllers** (PS4 / PS5), metres or feet, following your game settings.
+- **Keyboard, mouse, Xbox and PlayStation controllers** (Xbox 360 to Series, PS4 / PS5), metres or feet, following your game settings.
 
 ![Places shared by other players](images/discover.jpg)
 
@@ -95,7 +100,7 @@ Played in-game on VISE 0.9.0, and it passes our automated tests on 0.9.0 and 0.9
 ## Installation
 
 1. Close the game.
-2. Download **RIP-Advisor-0.9.8.zip** from the [latest release](../../releases/latest).
+2. Download **RIP-Advisor-0.9.9.zip** from the [latest release](../../releases/latest).
 3. Copy its `plugins` and `scripts` folders into the folder where VISE is installed, next to your runner's `.exe`. Accept to merge the folders.
 4. Start the game, load your save, take out your phone and open **RIP Advisor**. If the icon is missing, take out your phone and press **F8**.
 5. Choose a nickname. That's it.
@@ -124,7 +129,11 @@ Close the game and delete `plugins/rip-advisor.asi`, `plugins/rip-advisor.ini`, 
 
 **Marre des sites de cartes interactives ?** Plus besoin, tout est dans ton téléphone. Et chaque découverte te fait grimper dans le classement mondial des explorateurs.
 
-**Nouveau dans la 0.9.8 :**
+**Nouveau dans la 0.9.9 :**
+- **Chasse au trésor :** « Chaud ou froid ? » te dit si tu te rapproches ou si tu t'éloignes, et ton téléphone te prévient quand une nouvelle photo arrive.
+- **Clavier et souris pris en charge**, et les manettes Xbox 360 sont mieux prises en charge.
+
+**Déjà là depuis la 0.9.8 :**
 - **La chasse au trésor de la semaine :** une photo mystère par semaine, la même pour tous, sans nom ni position. Trouve l'endroit, vas-y et gagne 50 XP. La réponse apparaît sur la carte la semaine suivante.
 - **Chaud ou froid ?** Ton téléphone te dit si tu te rapproches.
 - **La couronne de la semaine :** tout le monde repart de zéro le lundi. Le meilleur touriste de la semaine porte une couronne dorée pendant 7 jours, visible par tous, et gagne 5 000 $ en liquide dans le jeu.
@@ -142,7 +151,7 @@ Close the game and delete `plugins/rip-advisor.asi`, `plugins/rip-advisor.ini`, 
 **Installation**
 
 1. Ferme le jeu.
-2. Télécharge **RIP-Advisor-0.9.8.zip** dans la [dernière version](../../releases/latest).
+2. Télécharge **RIP-Advisor-0.9.9.zip** dans la [dernière version](../../releases/latest).
 3. Copie ses dossiers `plugins` et `scripts` dans le dossier où VISE est installé, à côté du `.exe` de ton lanceur. Accepte de fusionner les dossiers.
 4. Lance le jeu, charge ta partie, sors ton téléphone et ouvre **RIP Advisor**. Si l'icône manque, sors ton téléphone et appuie sur **F8**.
 5. Choisis un pseudo. C'est tout.
