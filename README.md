@@ -20,6 +20,10 @@ No multiplayer, no lobby, nobody blowing up your car. Your story stays yours. On
 
 https://github.com/user-attachments/assets/a406ca5d-ac69-4286-9956-42cb9fdb60ab
 
+## 🔧 Fixed in 1.0.1
+
+- On some runners, such as Darner and Larp More Better, PS4 and PS5 controllers could do nothing in the app, and buttons could open other phone apps behind it. The controls now work there too.
+
 ## 🆕 New in 1.0
 
 ![GeoGhostr: five photos taken by players, find each one on the map](images/new-geoghostr.jpg)
@@ -83,7 +87,7 @@ https://github.com/user-attachments/assets/a406ca5d-ac69-4286-9956-42cb9fdb60ab
 **You need** VISE 0.9.0 or newer, downloaded from its official page only, and an Internet connection.
 
 1. Close the game.
-2. Download **RIP-Advisor-1.0.zip** from the [latest release](../../releases/latest).
+2. Download **RIP-Advisor-1.0.1.zip** from the [latest release](../../releases/latest).
 3. Copy its `plugins` and `scripts` folders into the folder where VISE is installed, next to your runner's `.exe`. Accept to merge the folders.
 4. Start the game, load your save, take out your phone and open **RIP Advisor**. If the icon is missing, take out your phone and press **F8**.
 5. Choose a nickname. That's it.
@@ -92,7 +96,7 @@ https://github.com/user-attachments/assets/a406ca5d-ac69-4286-9956-42cb9fdb60ab
 
 **Uninstalling?** Close the game and delete `plugins/rip-advisor.asi`, `plugins/rip-advisor.ini`, `scripts/rip_advisor.luau`, the `scripts/rip_advisor` folder and the `scripts/lib/rip_advisor_*.luau` files.
 
-Version 1.0 was played in-game on VISE 1.2.1. It also passes our automated tests with the files of VISE 0.9.0 and 1.2.1.
+Version 1.0 was played in-game on VISE 1.2.1. Version 1.0.1 only changes how the controls are read; a player confirmed the fix on Darner.
 
 ## 🔎 Good to know
 
@@ -137,6 +141,10 @@ https://github.com/user-attachments/assets/edacb665-b55a-443e-93bd-2fbe73881368
 
 **Marre des sites de cartes interactives ?** Plus besoin, tout est dans ton téléphone.
 
+**Corrigé dans la 1.0.1**
+
+- Sur certains lanceurs, comme Darner et Larp More Better, les manettes PS4 et PS5 pouvaient ne rien faire dans l'appli, et les boutons pouvaient ouvrir d'autres applis du téléphone derrière. Les commandes y marchent maintenant.
+
 **Nouveau dans la 1.0**
 
 - **GeoGhostr, le mini-jeu.** La flemme de sortir ? Cinq photos prises par d'autres joueurs : retrouve chaque endroit sur la carte. Plus tu es près, plus tu marques, jusqu'à 5 000 points. Les meilleurs scores de la semaine sont classés, et les bonnes réponses donnent de l'XP.
@@ -166,7 +174,7 @@ https://github.com/user-attachments/assets/edacb665-b55a-443e-93bd-2fbe73881368
 Il te faut VISE 0.9.0 ou plus récent, téléchargé uniquement depuis sa page officielle, et une connexion Internet.
 
 1. Ferme le jeu.
-2. Télécharge **RIP-Advisor-1.0.zip** dans la [dernière version](../../releases/latest).
+2. Télécharge **RIP-Advisor-1.0.1.zip** dans la [dernière version](../../releases/latest).
 3. Copie ses dossiers `plugins` et `scripts` dans le dossier où VISE est installé, à côté du `.exe` de ton lanceur. Accepte de fusionner les dossiers.
 4. Lance le jeu, charge ta partie, sors ton téléphone et ouvre **RIP Advisor**. Si l'icône manque, sors ton téléphone et appuie sur **F8**.
 5. Choisis un pseudo. C'est tout.
